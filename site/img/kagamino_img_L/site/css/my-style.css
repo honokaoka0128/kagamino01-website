@@ -1,0 +1,88 @@
+
+:root {
+    --blue:#142fff;
+    --purple:#8214ff;
+    --green:#13ac1a;
+    --red:#ff1414;;
+    --white:#FFF;
+    --charcoal:#b6b4b4;
+    --brown:#6b4023;
+    --turquoise:#2fdee1;
+    --orange:#ff8614;
+}
+
+body,
+html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+}
+.logo {
+    width: 120px;
+    margin-left: 30px;
+}
+.person {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    color: white;
+}
+
+#person-section01 {
+    background-image: url(../img/main-img-02-bg.png);
+    background: var(--blue);
+    background-position: none;
+    background-size: cover;
+}
+#person-section02 {
+    background: var(--purple);
+}
+#person-section03 {
+    background: var(--green);
+}
+#person-section04 {
+    background: var(--red);
+}
+#person-section05 {
+    background: var(--white);
+    color: #000;
+}
+#person-section06 {
+    background: var(--charcoal);
+}
+#person-section07 {
+    background: var(--brown);
+}
+#person-section08 {
+    background: var(--turquoise);
+}
+#person-section09 {
+    background: var(--orange);
+}
+
+.person-section-head {
+    display: flex;
+}
+.person-section-head-no {
+    width: 150px;
+}
+.person-section-head-name {
+    font-weight: bold;
+    font-size: 3.5rem;
+}
+.person-section-head-name span {
+    font-weight: 200;
+    font-size: 1.5rem;
+}
+.person-section-head-color{
+    width: 30px;
+}
+.person-section-text {
+    font-size: 1.3rem;
+}
